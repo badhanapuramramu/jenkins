@@ -1,0 +1,28 @@
+pipeline
+{
+agent,any
+{
+stage
+{
+stage('Build')
+{
+steps
+{
+echo"building the project"
+}}
+stage('test')
+{
+steps
+{
+echo"testing the project"
+}}
+stage
+stage(Debug')
+{
+steps
+{
+echo"debuging the project"
+}}
+}
+}
+}
