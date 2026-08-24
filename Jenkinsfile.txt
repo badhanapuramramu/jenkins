@@ -1,28 +1,23 @@
-pipeline
-{
-agent,any
-{
-stage
-{
-stage('Build')
-{
-steps
-{
-echo"building the project"
-}}
-stage('test')
-{
-steps
-{
-echo"testing the project"
-}}
-stage
-stage(Debug')
-{
-steps
-{
-echo"debuging the project"
-}}
-}
-}
+pipeline {
+    agent any
+
+    stages {
+        stage('Build') {
+            steps {
+                echo "Building the project"
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo "Testing the project"
+            }
+        }
+
+        stage('Debug') {
+            steps {
+                echo "Debugging the project"
+            }
+        }
+    }
 }
